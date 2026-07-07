@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+
+  background: pink;
+  user-select: none;
+  -webkit-app-region: drag;
+}
+
+
+ .app {
+  position: relative;
+  width: 265px;
+  height: 285px;
+}
+
+.app-icon {
+  max-width: 100%;
+  max-height: 100%;
+  display: block;
+}
+#month {
+    position: absolute;
+    top: 45px;
+    left: 50%;
+    transform: translateX(-50%);
+    
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#date {
+    position: absolute;
+    top: 110px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    color: white;
+    font-size: 92px;
+    line-height: 1;
+}
+#day {
+    position: absolute;
+    top: 200px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    color: white;
+    font-size: 22px;
+}
+
+
+#year {
+    position: absolute;
+    top: 237px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    color: white;
+    font-size: 22px;
+}
+#button,
+input,
+textarea,
+select {
+  -webkit-app-region:no-drag;
+}
